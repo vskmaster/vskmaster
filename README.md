@@ -8,11 +8,11 @@
 
 <br/>
 
-<a href="https://github.com/santhakumarv" target="_blank"><img src="https://img.shields.io/badge/GitHub-0C0A59?style=for-the-badge&logo=github&logoColor=A838F2" /></a>
-<a href="https://linkedin.com/in/santhakumarv" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0C0A59?style=for-the-badge&logo=linkedin&logoColor=5C16F2" /></a>
-<a href="https://santhakumarv.dev" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0C0A59?style=for-the-badge&logo=vercel&logoColor=A838F2" /></a>
-<a href="mailto:santhakumarv@example.com" target="_blank"><img src="https://img.shields.io/badge/Email-0C0A59?style=for-the-badge&logo=gmail&logoColor=5C16F2" /></a>
-<a href="https://instagram.com/santhakumarv" target="_blank"><img src="https://img.shields.io/badge/Instagram-0C0A59?style=for-the-badge&logo=instagram&logoColor=A838F2" /></a>
+<a href="https://github.com/vskmaster" target="_blank"><img src="https://img.shields.io/badge/GitHub-0C0A59?style=for-the-badge&logo=github&logoColor=A838F2" /></a>
+<a href="https://www.linkedin.com/in/santhakumarv/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0C0A59?style=for-the-badge&logo=linkedin&logoColor=5C16F2" /></a>
+<a href="https://santhakumardesigner.framer.website/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0C0A59?style=for-the-badge&logo=vercel&logoColor=A838F2" /></a>
+<a href="mailto:santhakumar1542005@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-0C0A59?style=for-the-badge&logo=gmail&logoColor=5C16F2" /></a>
+<a href="https://www.instagram.com/vskmaster/" target="_blank"><img src="https://img.shields.io/badge/Instagram-0C0A59?style=for-the-badge&logo=instagram&logoColor=A838F2" /></a>
 
 <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="0" height="0" alt="" />
 
@@ -177,11 +177,11 @@ Refining personal brand + contributing to OSS
 2025 — Present     Marketing Associate & Design Coordinator
                     NULLGRIDS Labs
 
+2026               FullStack Development Intern
+                    Let's GameTech
+
 2025               Web Developer Intern
                     NXT Logic Software Solutions
-
-2024               Dynamic Web Development Intern
-                    Let's GameTech
 
 2024               Advanced Java Training & Full Stack Presentation
                     Gateway Software Solutions
